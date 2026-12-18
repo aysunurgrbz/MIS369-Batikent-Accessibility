@@ -30,40 +30,11 @@ A total of 216 grid cells were analysed using five variables:
 - Bus stop accessibility percentage
 - Joint accessibility percentage
 
-The final model consists of four accessibility clusters (K = 4).
+Alternative cluster numbers from K = 1 to K = 10 were evaluated using the Elbow Method. The final model consists of four accessibility clusters (K = 4).
 
-## Main Findings
+## Cluster Distribution
 
-| Indicator | Reported Result |
-|---|---:|
-| Vector-based joint accessibility | 90.19% |
-| Raster-based joint accessibility | 89.88% |
-| Pedestrian network joint accessibility | 87.40% |
-| Number of grid cells | 216 |
-| Number of clusters | 4 |
-| Low-accessibility grid cells | 22 |
-| Silhouette Score | 0.6303 |
-| WCSS | 221.4815 |
-
-## Python Code
-
-[KMeans_Analysis_V2.py](KMeans_Analysis_V2.py)
-
-The script includes logarithmic transformation, Z-score standardisation, K-Means clustering, cluster summaries, WCSS calculation, Silhouette Score calculation and comparison with stored cluster assignments.
-
-## Software and Data Sources
-
-- QGIS
-- Python
-- Microsoft Excel
-- OpenStreetMap
-
-## Reproducibility
-
-The Python script was reconstructed from the original QGIS console history. It is designed to run within the QGIS Python environment and requires the corresponding project layer and attribute fields. The script operates in read-only mode.
-
-The results listed above are the results reported in the final project report.
-
-## Academic Purpose
-
-This repository was created to document the analytical workflow and provide access to the Python code used in the MIS369 final project.
+| Cluster | Accessibility Profile | Grid Cells | Share (%) |
+|---|---|---:|---:|
+| 0 | Very High Joint Accessibility | 96 | 44.44 |
+| 1 | Green Space Dominant
